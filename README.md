@@ -192,6 +192,16 @@ jupyter notebook diabetes.ipynb
 
 This project is certified by **St James School of Medicine** as part of the MentorMind Mentor Led Internship Program.
 
+### Certificate of Recognition
+
+**Title:** Certificate of Recognition, Predict the Onset of Diabetes Based on Diagnostic Data  
+**Issued through:** MentorMind Mentor Led Internship  
+**Certified by:** St James School of Medicine  
+**Recipient:** Atharv Shiwarkar  
+**Note:** Awarded for original work that met industry standards.
+
+![Certificate of Recognition](certificate.png)
+
 ---
 
 ## 👤 Author
